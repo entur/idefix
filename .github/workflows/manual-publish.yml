@@ -24,7 +24,7 @@ jobs:
           jdkFile: ${{ runner.temp }}/liberica.tar.gz
           java-version: 21.0.13
       - name: Cache Maven dependencies
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}
